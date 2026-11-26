@@ -241,4 +241,41 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://chevrette.shop/goat-empire/terms-ru"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://chevrette.shop/goat-empire/terms"/>
   </url>
+  <url>
+    <loc>https://chevrette.shop/clash/privacy</loc>
+    <lastmod>2026-11-27</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chevrette.shop/clash/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://chevrette.shop/clash/privacy-ru"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://chevrette.shop/clash/privacy"/>
+  </url>
+  <url>
+    <loc>https://chevrette.shop/clash/privacy-ru</loc>
+    <lastmod>2026-11-27</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chevrette.shop/clash/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://chevrette.shop/clash/privacy-ru"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://chevrette.shop/clash/privacy"/>
+  </url>
+  <url>
+    <loc>https://chevrette.shop/clash/terms</loc>
+    <lastmod>2026-11-27</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chevrette.shop/clash/terms"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://chevrette.shop/clash/terms-ru"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://chevrette.shop/clash/terms"/>
+  </url>
+  <url>
+    <loc>https://chevrette.shop/clash/terms-ru</loc>
+    <lastmod>2026-11-27</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chevrette.shop/clash/terms"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://chevrette.shop/clash/terms-ru"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://chevrette.shop/clash/terms"/>
+  </url>
+  <url>
+    <loc>https://chevrette.shop/clash/delete-account</loc>
+    <lastmod>2026-11-27</lastmod>
+    <priority>0.4</priority>
+  </url>
 </urlset>
