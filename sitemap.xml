@@ -34,6 +34,22 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://chevrette.shop/goat-empire/"/>
   </url>
   <url>
+    <loc>https://chevrette.shop/clash/</loc>
+    <lastmod>2026-11-25</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chevrette.shop/clash/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://chevrette.shop/ru/clash/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://chevrette.shop/clash/"/>
+  </url>
+  <url>
+    <loc>https://chevrette.shop/ru/clash/</loc>
+    <lastmod>2026-11-25</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chevrette.shop/clash/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://chevrette.shop/ru/clash/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://chevrette.shop/clash/"/>
+  </url>
+  <url>
     <loc>https://chevrette.shop/city</loc>
     <lastmod>2026-11-25</lastmod>
     <priority>0.9</priority>
